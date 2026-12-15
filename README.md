@@ -38,3 +38,5 @@
 </div>
 
 ###
+Note: I try to do development with open-source tools or whatever I get to try or test for free, so the whole development process tends to be very slow
+Plus, I'm doing this to learn, so there will be a ton of weird bugs
