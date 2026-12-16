@@ -38,5 +38,4 @@
 </div>
 
 ###
-Note: I try to do development with open-source tools or whatever I get to try or test for free, so the whole development process tends to be very slow
-Plus, I'm doing this to learn, so there will be a ton of weird bugs
+ɴᴏᴛᴇ: ɪ ᴛʀʏ ᴛᴏ ᴅᴏ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ᴡɪᴛʜ ᴏᴘᴇɴ-ꜱᴏᴜʀᴄᴇ ᴛᴏᴏʟꜱ ᴏʀ ᴡʜᴀᴛᴇᴠᴇʀ ᴀᴠɪᴀʟᴀʙʟᴇ ɪ ɢᴇᴛ ᴛᴏ ᴛʀʏ ᴏʀ ᴛᴇꜱᴛ ꜰᴏʀ ꜰʀᴇᴇ, ꜱᴏ ᴛʜᴇ ᴡʜᴏʟᴇ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ᴘʀᴏᴄᴇꜱꜱ ᴛᴇɴᴅꜱ ᴛᴏ ʙᴇ ᴠᴇʀʏ ꜱʟᴏᴡ ᴘʟᴜꜱ, ɪ'ᴍ ᴅᴏɪɴɢ ᴛʜɪꜱ ᴛᴏ ʟᴇᴀʀɴ, ꜱᴏ ᴛʜᴇʀᴇ ᴡɪʟʟ ʙᴇ ᴀ ᴛᴏɴ ᴏꜰ ᴡᴇɪʀᴅ ʙᴜɢꜱ
